@@ -2,10 +2,8 @@
 
 
 Set Ip addresses on foster laptop
-
  
 <img width="311" alt="foster laptop" src="https://github.com/DeanPalovich/Net-330/assets/123338565/8d9d0ed0-2b24-4179-b9f9-526b70d9137f">
-
 
 
 <img width="467" alt="CNCS router" src="https://github.com/DeanPalovich/Net-330/assets/123338565/2ec4038d-1ab1-4187-a71d-e53d1403b176">
