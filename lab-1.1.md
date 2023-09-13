@@ -19,5 +19,9 @@ Set up the skiff server ip address
 
 send a ping from laptop and should be able to send and receive packets to the server
 
+<img width="463" alt="Foster laptop command" src="https://github.com/DeanPalovich/Net-330/assets/123338565/335d994a-b440-4038-9742-a8803bc3d3fa">
+
+This is the entire diagram of the lab
+
 <img width="486" alt="overview of diagram" src="https://github.com/DeanPalovich/Net-330/assets/123338565/7085a131-2c91-4840-94be-19c9b7dc98da">
 
