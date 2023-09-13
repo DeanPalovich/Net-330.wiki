@@ -1,4 +1,4 @@
-#Net 330 lab 1.1 
+# Net 330 lab 1.1 
 
 
 Set Ip addresses on foster laptop
