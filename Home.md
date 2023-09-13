@@ -1,6 +1,9 @@
-#Net 330 lab 1.1 Set Ip addresses on laptop.
+#Net 330 lab 1.1 
 
 
+Set Ip addresses on foster laptop
+
+ 
 <img width="311" alt="foster laptop" src="https://github.com/DeanPalovich/Net-330/assets/123338565/8d9d0ed0-2b24-4179-b9f9-526b70d9137f">
 
 
